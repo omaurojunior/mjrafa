@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Transporte Fretado - Mauro Jr</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div style="text-align: left; margin-bottom: 15px;">
+            <a href="../index.html" style="text-decoration: none; color: #007bff;">
+                ← Voltar ao Menu
+            </a>
+        </div>
+
+        <!-- ÁREA DO DESAFIO 2: Exibição de Data e Hora -->
+        <div id="data-hora" style="text-align: center; font-size: 0.85em; color: #666; margin-bottom: 15px; font-weight: bold;">
+            Carregando data...
+        </div>
+
+        <h2>Custo de Transporte</h2>
+        
+        <label>Quantidade de Funcionários:</label>
+        <input type="number" id="qtdFuncionarios" placeholder="Ex: 60">
+
+        <label>Quantidade de Dias Úteis:</label>
+        <input type="number" id="diasUteis" placeholder="Ex: 22">
+
+        <button onclick="calcularTransporte()" class="btn-calcular">Calcular Custo Mensal</button>
+        <button onclick="limparCampos()" class="btn-limpar">Limpar</button>
+
+        <div class="resultado-area">
+            <strong>Custo Mensal Total:</strong>
+            <p id="resultado"></p>
+            <small id="detalheCusto" style="display:block; margin-top: 5px; color: #666;"></small>
+        </div>
+    </div>
+
+    <script src="codigo.js"></script>
+</body>
+</html>

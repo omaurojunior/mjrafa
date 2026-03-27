@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cálculo de Horas Extras</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div style="text-align: left; margin-bottom: 15px;">
+            <a href="../index.html" style="text-decoration: none; color: #007bff;">
+                ← Voltar ao Menu
+            </a>
+        </div>
+
+        <!-- NOVO: Área para exibir a data e hora -->
+        <div id="data-hora" style="text-align: center; font-size: 0.85em; color: #666; margin-bottom: 15px; font-weight: bold;">
+            Carregando data...
+        </div>
+
+        <h2>Cálculo de Horas Extras</h2>
+        
+        <label>Salário Bruto (R$):</label>
+        <input type="number" id="salarioBruto" placeholder="Ex: 3000">
+
+        <label>Horas Extras (Dias Úteis):</label>
+        <input type="number" id="horasUteis" placeholder="Quantidade de horas">
+
+        <label>Horas Extras (Finais de Semana):</label>
+        <input type="number" id="horasFimSemana" placeholder="Quantidade de horas">
+
+        <button onclick="calcularHorasExtras()" class="btn-calcular">Calcular Total</button>
+        <button onclick="limparCampos()" class="btn-limpar">Limpar</button>
+
+        <div class="resultado-area">
+            <strong>Valor a Receber:</strong>
+            <p id="resultado"></p>
+        </div>
+    </div>
+
+    <script src="codigo.js"></script>
+</body>
+</html>
